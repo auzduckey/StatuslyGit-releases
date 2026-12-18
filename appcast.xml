@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>StatuslyGit updates</title>
+    <link>https://github.com/auzduckey/StatuslyGit-releases</link>
+    <description>Most recent changes of StatuslyGit</description>
+    <language>en</language>
+    <!-- Newest release first. -->
+    <item>
+      <title>Version 0.1.0</title>
+      <pubDate>Fri, 18 Dec 2026 15:30:00 +0000</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[First public release: Git status badges in Finder, a right-click menu, history, commit, branches and safe undo.]]></description>
+      <enclosure url="https://github.com/auzduckey/StatuslyGit-releases/releases/download/v0.1.0/StatuslyGit-0.1.0.dmg"
+                 sparkle:edSignature="+4h3obb4vthlxCDaatA+hKqCB8hq6RBMCMxplb1hCSXLCTakjV6huhNJq7ZH1c1cEtvZur0R0HlKgUPNaBdTDg=="
+                 length="3289529" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
